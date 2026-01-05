@@ -1,8 +1,5 @@
-# 🎓 Placement Management System (PMS-CGC-U)
+# 🎓 Campus Recruitment Portal (CRP-NGN)
 
-<div align="center">
-
-![PMS Logo](https://img.shields.io/badge/PMS-CGC--U-blue?style=for-the-badge&logo=graduation-cap&logoColor=white)
 
 ### 🚀 **The Future of Campus Placement Management**
 
